@@ -9,6 +9,6 @@ Simply connect to it with any device and it should open automatically the config
 
 There you should be greeted by the WiFi Manager and you can tell the light what are your WiFi credentials. 
 
-If there is no WiFi in your venue you can also use the Hotspot on your phone. But be aware that the mobiles hotspots do not have the same power as a home router to redirect packages and it will really drain your battery fast to do it like this so be sure to do this while charging.
+If there is no WiFi in your venue you can also use the Hotspot on your phone. But be aware that mobile hotspots do not have the same power as a home router to redirect packages and it will really drain your battery fast to do it like this so be sure to do this while charging.
 
 [WiFiManager](https://github.com/tzapu/WiFiManager) was developed by Tzapu and it's a great addition to IoT projects.
