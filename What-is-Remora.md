@@ -4,7 +4,7 @@ We made Remora since we wanted a simple way to trigger fast animations from ORCÎ
 
 ;52R >-< 2 chaser animations in 200 milliseconds with Hue angle R (27*10: 270Â° Blue)
 
-Every time an Orca beat hits the UDP ; sign this short animation will run on the Led strip. Easy concept, no brainer, and no complex parameters. Just check the [full animations list](https://github.com/martinberlin/Remora/wiki/Animations-index)
+Every time an Orca beat hits the UDP ; sign this short animation will run on the Led strip. Easy concept with no complex parameters except understanding the Hue angle and the base 35 table that is the same that Orca uses. Just check the [full animations list](https://github.com/martinberlin/Remora/wiki/Animations-index)
 
 ### UDPX Pixels
 
