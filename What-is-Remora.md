@@ -1,6 +1,6 @@
 ![Lighting fish](https://raw.githubusercontent.com/martinberlin/Remora/master/extras/img/remora-370.png)
 
-Remora is a simple pseudo animation language that works as a companion to Orca receiving UDP short instructions and sending animations to addressable LED stripes. We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using UDP:
+Remora is a simple pseudo animation language that works as a companion to ORCΛ receiving UDP short instructions and sending animations to addressable LED stripes. We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using UDP:
 
 ;410 <-  left chaser in 100 milliseconds with Hue angle 0 (Red)
 
