@@ -8,4 +8,4 @@ Remora is a simple pseudo animation language that works as a companion to Orca r
 
 ;635 ->   right chaser in 300 milliseconds with Hue angle 5 (Green)
 
-After it's second review it also understands the Pixels protocol so if you send a UDP message with a payload larger than 10 bytes it will be interpreted using [UDPX](http://api.slosarek.eu/udpx/). This uses the [Pixels protocol](https://github.com/IoTPanic/pixels) that was developed by IoTPanic.
+After it's second review it also understands the Pixels protocol so if you send a UDP message with a payload larger than 10 bytes and can be tested using [the UDPX online tester](http://api.slosarek.eu/udpx/). This uses the [Pixels protocol](https://github.com/IoTPanic/pixels) that was developed by IoTPanic.
