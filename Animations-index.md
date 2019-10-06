@@ -1,7 +1,8 @@
 Remember that if you are using the UDProxy you need to prepend one character to these animations to represent the Controller IP you want to address.
 
-    Divides the Strip length into sections and plays the Note
-    ;01C0  (C is a chord, from a to G) in Hue angle 0
+    Divides the Strip length into sections and plays the Note.
+    1 is a short duration. C is a DO Chord, from a to G like in Orca, with Hue angle 0 color Red
+    ;01C0  
 
     <- left degrade from R Blue to 0 Red (duration Z: slow)
     ;1Z0R
