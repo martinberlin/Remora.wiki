@@ -1,9 +1,12 @@
-We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using UDP:
+We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using [UDP short commands](https://github.com/martinberlin/Remora/wiki/Animations-index):
 
 ;410 <-  left chaser in 100 milliseconds with Hue angle 0 (Red)
 
 ;52R >-< 2 chaser animations in 200 milliseconds with Hue angle R (27*10: 270° Blue)
 
-;635 ->   right chaser in 300 milliseconds with Hue angle 5 (Green)
+After the second review, it also understands the [Pixels protocol](https://github.com/IoTPanic/pixels). Sending a UDP message larger than 10 bytes will be interpreted as a custom Pixel animation instead of an animation that takes place in the ESP32 itself like the ORCΛ animations. This protocol can be tested using [the UDPX online tester](http://api.slosarek.eu/udpx/). 
 
-After it's second review it also understands the Pixels protocol so if you send a UDP message with a payload larger than 10 bytes is interpreted as a custom Pixels animation and can be tested using [the UDPX online tester](http://api.slosarek.eu/udpx/). This uses the [Pixels protocol](https://github.com/IoTPanic/pixels) that was developed by IoTPanic.
+**Credits are due: **
+
+Pixel protocol that was developed by [IoTPanic](https://github.com/IoTPanic).
+UDPX online tester frontend was developed by [Hendrik](https://github.com/hputzek)
