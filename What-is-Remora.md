@@ -1,8 +1,10 @@
-We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using [UDP short commands](https://github.com/martinberlin/Remora/wiki/Animations-index):
+We made Remora since we wanted a simple way to trigger fast animations from ORCΛ using [UDP short commands](https://github.com/martinberlin/Remora/wiki/Animations-index) with 3 to 5 characters:
 
 ;410 <-  left chaser in 100 milliseconds with Hue angle 0 (Red)
 
 ;52R >-< 2 chaser animations in 200 milliseconds with Hue angle R (27*10: 270° Blue)
+
+Every time an Orca beat hits the UDP ; sign this short animation will run on the Led strip. Easy concept, no brainer, and no complex parameters. Just check the [full animations list](https://github.com/martinberlin/Remora/wiki/Animations-index)
 
 ### UDPX Pixels
 
