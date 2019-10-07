@@ -38,6 +38,6 @@ But I already cooked a bit some functions that will make your life easier.
 ```
 
 And a good start is to simply copy the function moveAnimUpdate to give it a new name and in this new function update things after reading Neopixels examples to get what you want to do. 
-Neopixels is a great library and it supports up to 8 RMT channels in an ESP32, so theoretically you can control [many Led stripes with a single board](https://twitter.com/martinfasani/status/1180741231720185856). That of course in case you want to really expand this in to something much bigger. Well you could, and using just a single 4x1 cm or even smaller controller provided you have the sufficient power source to feed the Led Strips.
+Neopixels is a great library and it supports up to 8 RMT channels in an ESP32, so theoretically you can control [many Led stripes with a single board](https://twitter.com/martinfasani/status/1180741231720185856). That of course in case you want to really expand this into something much bigger. 
 
 Keep in mind every RGB or RGBw Pixel has a little chip inside, and even when they are all off, every pixel consumes 1mA. Sounds irrelevant but if you have 1000 pixels, you are drawing 1 Ampere over the wire, even when all LEDs are off.
